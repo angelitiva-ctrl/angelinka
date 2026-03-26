@@ -1,0 +1,123 @@
+/*  ОБЩИЙ ФОН И ТЕКСТ */
+body {
+    margin: 0;
+    background: linear-gradient(to bottom, #061a2b, #0b3a5a, #1e5f8c);
+    font-family: 'Montserrat', Arial, sans-serif;
+    color: #e3f2fd;
+}
+
+/*  ОСНОВНОЙ КОНТЕЙНЕР */
+.content {
+    width: 900px;
+    margin: 20px auto;
+    padding: 15px;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    border-radius: 15px;
+}
+
+/* ВЕРХ */
+.toph {
+    height: 50px;
+    background: linear-gradient(to right, #0d47a1, #1976d2);
+    border-radius: 10px 10px 0 0;
+}
+
+/*  ЛОГО */
+.title img {
+    width: 180px;
+}
+
+/*  МЕНЮ */
+.nav a {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #90caf9;
+    text-decoration: none;
+}
+
+.nav a:hover {
+    color: #ffffff;
+}
+
+/*  ЗАГОЛОВКИ СТАТЕЙ */
+h2 {
+    font-family: 'Playfair Display', serif;
+    color: #81d4fa;
+    font-size: 22px;
+    transition: 0.3s;
+}
+
+h2:hover {
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+/*  БОКОВАЯ ПАНЕЛЬ */
+.right {
+    float: left;
+    width: 200px;
+    margin-right: 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+}
+
+/*  ЦЕНТР */
+.center {
+    float: right;
+    width: 650px;
+}
+
+/*  ССЫЛКИ */
+a {
+    color: #81d4fa;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ffffff;
+}
+
+/*  СПИСКИ */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+/*  ДАТА */
+.date {
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+    text-align: right;
+    color: #b0bec5;
+    border-top: 1px solid #1e88e5;
+    margin-top: 10px;
+    padding-top: 5px;
+}
+
+/*  РЕКЛАМА */
+.boxad {
+    background: rgba(0, 0, 0, 0.25);
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/*  ФУТЕР */
+.footer {
+    clear: both;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    background: #0d47a1;
+    border-radius: 0 0 10px 10px;
+    font-family: 'Montserrat', sans-serif;
+}
